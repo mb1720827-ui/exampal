@@ -17,6 +17,9 @@ Every year about 2 million Nigerians sit the UTME. Most practise from past-quest
 |---|---|---|
 | Use of English | 64 across 7 topics | Hand-written |
 | Mathematics | 216 across 17 topics | Generated from 18 templates with computed answers |
+| IELTS-style English | 27 across 3 topics | Drafted by AI, blind-checked, reviewed |
+| SAT-style Math, Reading and Writing | 36 across 4 topics | Drafted by AI, blind-checked, reviewed |
+| University 100 level: Computing, Economics | 36 across 4 topics | Drafted by AI, blind-checked, reviewed |
 | Physics, Chemistry, Biology… | [Help wanted](CONTRIBUTING.md#adding-a-new-subject) | |
 
 ## Use the bank
@@ -31,6 +34,15 @@ curl "https://exampal-chi.vercel.app/api/v1/questions?subject=mathematics&topic=
 ```
 
 Each question has `stem`, four `options`, `answer` (0–3), `explanation`, `topic` and, for hand-written questions, `author`. Credit: *"Questions from the ExamPal open UTME question bank, CC BY 4.0"*, with a link to this repo.
+
+## Students' own questions
+
+Signed-in students can make private practice for any exam at `/my`:
+
+- **AI question maker:** from a topic, pasted notes or a photo. One AI call drafts 10 questions, a second answers them without the key, and only the ones they agree on are saved. It uses Gemini's free tier, which Google doesn't allow for under-18s, so the app asks. Limits: 3 sets a day per student, 100 for the whole site.
+- **Add your own:** type a question in. Offered questions wait at `/review` until a reviewer approves them for the public library.
+
+To run it, apply `supabase/migrations/`, set `GEMINI_API_KEY`, and add reviewers to `exampal_reviewers` in the Supabase SQL Editor. To change the AI provider, edit `askAI` in `src/lib/ai.ts`.
 
 ## Contribute
 

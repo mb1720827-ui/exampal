@@ -1,0 +1,137 @@
+[
+  {
+    "id": "sat-standard-english-conventions-01",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "The collection of handwritten letters by the poet, which scholars at a university library recently digitized, ______ valuable insights into how the poet revised early drafts.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "have offered",
+      "offers",
+      "are offering",
+      "offer"
+    ],
+    "answer": 1,
+    "explanation": "The subject of the sentence is the singular noun \"collection,\" not \"letters\" or \"scholars,\" so it needs the singular verb \"offers.\" The other choices are plural verbs that wrongly agree with nouns closer to the blank.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-02",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "Mangrove forests along the Niger Delta coastline are remarkable carbon stores: they lock away large amounts of carbon in ______ waterlogged soils for centuries.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "its",
+      "it's",
+      "they're",
+      "their"
+    ],
+    "answer": 3,
+    "explanation": "The pronoun refers to the plural noun \"forests\" and must show possession, so the plural possessive pronoun \"their\" is correct. \"It's\" and \"they're\" are contractions, and \"its\" is singular.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-03",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "Chinua Achebe published his first novel, Things Fall Apart, in ______ novel has since been translated into dozens of languages and is studied in schools worldwide.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "1958; the",
+      "1958 the",
+      "1958, the",
+      "1958, and, the"
+    ],
+    "answer": 0,
+    "explanation": "Two independent clauses are being joined, so a semicolon is needed: \"1958; the\" correctly separates them. A comma alone creates a comma splice, and no punctuation creates a run-on sentence.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-04",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "After three growing seasons of field trials, the agricultural researchers finally identified the single factor that most limited cassava yields in the ______ poor drainage of the clay soil during the rainy months.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "region, which the",
+      "region: the",
+      "region; the",
+      "region, and the"
+    ],
+    "answer": 1,
+    "explanation": "The words after the blank are a phrase that explains what \"the single factor\" was, not an independent clause, so a colon is correct: \"region: the.\" A semicolon or \", and\" would need a full independent clause to follow.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-05",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "Having analyzed rainfall records collected over thirty years from forty weather stations across northern Nigeria, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "it became clear to the climatologist that the dry season had grown longer.",
+      "the climatologist concluded that the dry season had grown longer.",
+      "the records showed the climatologist that the dry season had grown longer.",
+      "the conclusion reached by the climatologist was that the dry season had grown longer."
+    ],
+    "answer": 1,
+    "explanation": "The opening modifier describes whoever analyzed the records, so that person must come right after the comma: \"the climatologist concluded that the dry season had grown longer.\" The other choices make it seem that a conclusion, \"it,\" or the records did the analyzing.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-06",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "When the new bridge across the river finally opened to traffic in 2021, the engineers who designed it ______ on the project for nearly six years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "work",
+      "have been working",
+      "had been working",
+      "will have worked"
+    ],
+    "answer": 2,
+    "explanation": "The engineers' work happened over a period that ended before another past event, the bridge's opening in 2021, so the past perfect progressive \"had been working\" is correct. The present perfect and future perfect forms do not fit this past time frame.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-07",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "Although both ______ studies examined the same species of tilapia raised in identical fish ponds, their conclusions about the fish's growth rate differed sharply.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "researchers'",
+      "researcher's",
+      "researchers's",
+      "researchers"
+    ],
+    "answer": 0,
+    "explanation": "The studies belong to more than one researcher (\"both\"), so the plural possessive \"researchers'\" is needed. \"Researcher's\" is singular possessive, \"researchers\" is not possessive, and \"researchers's\" is not a correct form.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-08",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "Marine biologist ______ a decade tracking the nesting habits of green sea turtles on beaches near Lagos.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Adaeze Okafor spent",
+      ", Adaeze Okafor spent",
+      "Adaeze Okafor, spent",
+      "Adaeze, Okafor spent"
+    ],
+    "answer": 0,
+    "explanation": "When a title like \"Marine biologist\" comes directly before a name with no article, the name is essential and takes no commas, so \"Adaeze Okafor spent\" is correct. A comma between the subject and its verb is never correct.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-standard-english-conventions-09",
+    "subject": "sat-reading",
+    "topic": "Standard English conventions",
+    "stem": "The Benin ______ made by skilled guilds of metal casters for the royal court of the Kingdom of Benin, in what is now southern Nigeria.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Bronzes—a group of thousands of plaques and sculptures—were",
+      "Bronzes—a group of thousands of plaques and sculptures, were",
+      "Bronzes a group of thousands of plaques and sculptures were",
+      "Bronzes, a group of thousands of plaques and sculptures—were"
+    ],
+    "answer": 0,
+    "explanation": "The phrase describing the Bronzes is extra information and must be set off by matching punctuation on both sides, so \"Bronzes—a group of thousands of plaques and sculptures—were\" is correct. Mixing a dash with a comma, or using no punctuation, is not acceptable.",
+    "source": "generated"
+  }
+]

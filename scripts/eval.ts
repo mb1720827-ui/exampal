@@ -13,7 +13,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { z } from "zod";
-import { PROBLEMS, REVIEW_INSTRUCTIONS, summarizeEval, type EvalResult } from "../src/lib/eval-score";
+import { PROBLEMS, reviewInstructions, summarizeEval, type EvalResult } from "../src/lib/eval-score";
 import { loadBank } from "../src/lib/load-bank";
 import { LETTERS, type Question } from "../src/lib/questions";
 
@@ -27,7 +27,7 @@ const { values: args } = parseArgs({
 });
 
 const { bank } = loadBank(fileURLToPath(new URL("../bank", import.meta.url)));
-const subjectName = new Map(bank.subjects.map((s) => [s.id, s.name]));
+const subjects = new Map(bank.subjects.map((s) => [s.id, s]));
 let questions: Question[] = bank.questions;
 if (args.subject !== "all") questions = questions.filter((q) => q.subject === args.subject);
 if (args.limit) questions = questions.slice(0, Number(args.limit));
@@ -45,8 +45,8 @@ async function judge(q: Question): Promise<EvalResult> {
   const response = await client.messages.parse({
     model: args.model,
     max_tokens: 16000,
-    system: REVIEW_INSTRUCTIONS,
-    messages: [{ role: "user", content: `Subject: ${subjectName.get(q.subject) ?? q.subject}\nTopic: ${q.topic}\n\n${q.stem}\n\n${options}` }],
+    system: reviewInstructions(subjects.get(q.subject)?.exam ?? "JAMB UTME"),
+    messages: [{ role: "user", content: `Subject: ${subjects.get(q.subject)?.name ?? q.subject}\nTopic: ${q.topic}\n\n${q.stem}\n\n${options}` }],
     output_config: { format: zodOutputFormat(Verdict) },
   });
   const verdict = response.stop_reason === "refusal" ? null : response.parsed_output;

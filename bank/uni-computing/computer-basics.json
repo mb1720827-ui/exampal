@@ -1,0 +1,137 @@
+[
+  {
+    "id": "uni-computer-basics-01",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "What is the decimal equivalent of the binary number 1011?",
+    "options": [
+      "13",
+      "22",
+      "11",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "1011 in binary = (1 x 8) + (0 x 4) + (1 x 2) + (1 x 1) = 8 + 0 + 2 + 1 = 11.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-02",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "Which person is widely regarded as the father of the computer because he designed the Analytical Engine?",
+    "options": [
+      "John von Neumann",
+      "Charles Babbage",
+      "Blaise Pascal",
+      "Alan Turing"
+    ],
+    "answer": 1,
+    "explanation": "Charles Babbage designed the Analytical Engine in the 1830s. It had a mill (processor), a store (memory) and punched-card input, which is why he is called the father of the computer.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-03",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "Which part of the central processing unit performs arithmetic operations such as addition and logical operations such as comparison?",
+    "options": [
+      "Input unit",
+      "Arithmetic and Logic Unit",
+      "Control Unit",
+      "Main memory"
+    ],
+    "answer": 1,
+    "explanation": "The Arithmetic and Logic Unit carries out calculations and logical comparisons. The Control Unit only directs and coordinates the other parts of the computer.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-04",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "How many bits are contained in 4 bytes?",
+    "options": [
+      "16",
+      "4",
+      "64",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "One byte is 8 bits, so 4 bytes = 4 x 8 = 32 bits.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-05",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "Which of the following memory types loses its contents when the computer is switched off?",
+    "options": [
+      "Random Access Memory (RAM)",
+      "Read Only Memory (ROM)",
+      "USB flash drive",
+      "Hard disk drive"
+    ],
+    "answer": 0,
+    "explanation": "Random Access Memory (RAM) is volatile, so it needs power to keep data and loses its contents at shutdown. ROM, hard disks and flash drives are non-volatile.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-06",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "Convert the decimal number 25 to binary.",
+    "options": [
+      "10011",
+      "10101",
+      "11001",
+      "11010"
+    ],
+    "answer": 2,
+    "explanation": "Dividing 25 by 2 repeatedly gives remainders 1, 0, 0, 1, 1. Reading them from bottom to top gives 11001, which checks out because 16 + 8 + 1 = 25.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-07",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "Which of the following is an example of system software?",
+    "options": [
+      "Linux operating system",
+      "Adobe Photoshop",
+      "Microsoft Word",
+      "A school payroll program"
+    ],
+    "answer": 0,
+    "explanation": "The Linux operating system is system software because it manages the hardware and gives other programs a platform to run on. The others are application software made for particular user tasks.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-08",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "Computers of which generation used transistors in place of vacuum tubes as their main electronic component?",
+    "options": [
+      "Second generation",
+      "First generation",
+      "Fourth generation",
+      "Third generation"
+    ],
+    "answer": 0,
+    "explanation": "Second generation computers (about 1956 to 1963) used transistors in place of the vacuum tubes of the first generation. The third generation used integrated circuits, and the fourth used microprocessors.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-computer-basics-09",
+    "subject": "uni-computing",
+    "topic": "Computer basics",
+    "stem": "A text file on a computer is 2 KB in size. Taking 1 KB = 1024 bytes, how many bytes does the file contain?",
+    "options": [
+      "2048",
+      "1024",
+      "2000",
+      "16384"
+    ],
+    "answer": 0,
+    "explanation": "2 KB = 2 x 1024 bytes = 2048 bytes. Using 1000 gives the decimal value, not the binary one, and 16384 is the size in bits.",
+    "source": "generated"
+  }
+]

@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { buildMathQuestions } from "./math";
-import { QuestionSchema, SubjectSchema, type Question, type Subject } from "./questions";
+import { explainsAnswer, optionsDiffer, QuestionSchema, SubjectSchema, type Question, type Subject } from "./questions";
 
 export interface Bank {
   subjects: Subject[];
@@ -78,15 +78,14 @@ export function loadBank(root: string): { bank: Bank; problems: Problem[] } {
     if (twin) problems.push({ file, id: q.id, message: `this question is a duplicate of ${twin}` });
     seenQuestions.set(key, q.id);
 
-    if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== 4) {
+    if (!optionsDiffer(q.options)) {
       problems.push({ file, id: q.id, message: "the four options must all be different" });
     }
-    const right = q.options[q.answer];
-    if (!q.explanation.toLowerCase().includes(right.toLowerCase())) {
+    if (!explainsAnswer(q)) {
       problems.push({
         file,
         id: q.id,
-        message: `the explanation must mention the correct option ("${right}"). If it doesn't, the "answer" index may point at the wrong option.`,
+        message: `the explanation must mention the correct option ("${q.options[q.answer]}"). If it doesn't, the "answer" index may point at the wrong option.`,
       });
     }
   }

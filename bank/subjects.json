@@ -128,5 +128,51 @@
       "Heredity",
       "Evolution"
     ]
+  },
+  {
+    "id": "ielts-english",
+    "name": "IELTS-style English",
+    "exam": "IELTS",
+    "topics": [
+      "Academic vocabulary",
+      "Reading short passages",
+      "Grammar and linking words"
+    ]
+  },
+  {
+    "id": "sat-math",
+    "name": "SAT-style Math",
+    "exam": "SAT",
+    "topics": [
+      "Algebra",
+      "Data and percentages"
+    ]
+  },
+  {
+    "id": "sat-reading",
+    "name": "SAT-style Reading and Writing",
+    "exam": "SAT",
+    "topics": [
+      "Words in context",
+      "Standard English conventions"
+    ]
+  },
+  {
+    "id": "uni-computing",
+    "name": "Introduction to Computing",
+    "exam": "University 100 level",
+    "topics": [
+      "Computer basics",
+      "Number systems and logic"
+    ]
+  },
+  {
+    "id": "uni-economics",
+    "name": "Introduction to Economics",
+    "exam": "University 100 level",
+    "topics": [
+      "Demand and supply",
+      "National income"
+    ]
   }
 ]

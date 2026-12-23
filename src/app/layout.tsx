@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "ExamPal",
-  description: "Free JAMB UTME practice in Use of English and Mathematics, with an explanation for every answer.",
+  description: "Free practice questions for JAMB, IELTS, SAT and university courses, with an explanation for every answer.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

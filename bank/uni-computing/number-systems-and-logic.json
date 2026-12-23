@@ -1,0 +1,137 @@
+[
+  {
+    "id": "uni-number-systems-and-logic-01",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "What is the decimal equivalent of the binary number 101101?",
+    "options": [
+      "53",
+      "41",
+      "90",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "101101 (base 2) = 32 + 8 + 4 + 1 = 45. Each 1 bit is multiplied by its place value, which is a power of 2.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-02",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "Convert the decimal number 156 to hexadecimal.",
+    "options": [
+      "C9",
+      "912",
+      "9B",
+      "9C"
+    ],
+    "answer": 3,
+    "explanation": "156 divided by 16 gives 9 remainder 12, and 12 is written as C in hexadecimal, so the answer is 9C. Reading the remainders from last to first gives 9C, not C9.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-03",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "What is the binary equivalent of the octal number 725?",
+    "options": [
+      "111010101",
+      "111010110",
+      "101010111",
+      "111101010"
+    ],
+    "answer": 0,
+    "explanation": "Each octal digit becomes 3 bits: 7 = 111, 2 = 010, 5 = 101. Putting them together gives 111010101.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-04",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "Using 8-bit two's complement, how is the decimal number -20 represented?",
+    "options": [
+      "10010100",
+      "11101011",
+      "11101100",
+      "00010100"
+    ],
+    "answer": 2,
+    "explanation": "+20 is 00010100. Inverting all bits gives 11101011, and adding 1 gives 11101100, which is the two's complement form of -20.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-05",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "Which logic gate gives an output of 0 only when all of its inputs are 1?",
+    "options": [
+      "XOR",
+      "NOR",
+      "NAND",
+      "AND"
+    ],
+    "answer": 2,
+    "explanation": "A NAND gate is an AND gate followed by NOT. AND gives 1 only when all inputs are 1, so NAND gives 0 only in that case and 1 for every other input combination.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-06",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "Using the laws of Boolean algebra, the expression A + AB simplifies to:",
+    "options": [
+      "A",
+      "AB",
+      "B",
+      "A + B"
+    ],
+    "answer": 0,
+    "explanation": "By the absorption law, A + AB = A(1 + B) = A . 1 = A. The answer is A.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-07",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "How many rows are needed in a complete truth table for a logic circuit with 4 inputs?",
+    "options": [
+      "16",
+      "32",
+      "8",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "A truth table with n inputs has 2^n rows, so 4 inputs need 2^4 = 16 rows.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-08",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "What is the result of the binary addition 1011 + 0110?",
+    "options": [
+      "1101",
+      "10001",
+      "11101",
+      "10011"
+    ],
+    "answer": 1,
+    "explanation": "1011 is 11 and 0110 is 6, and 11 + 6 = 17. In binary, 17 is 10001; the final carry produces the fifth bit.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-number-systems-and-logic-09",
+    "subject": "uni-computing",
+    "topic": "Number systems and logic",
+    "stem": "What is the largest unsigned decimal value that can be stored in 8 bits?",
+    "options": [
+      "256",
+      "127",
+      "128",
+      "255"
+    ],
+    "answer": 3,
+    "explanation": "8 bits give 2^8 = 256 different values, from 0 to 255. So the largest unsigned value is 255 (binary 11111111).",
+    "source": "generated"
+  }
+]

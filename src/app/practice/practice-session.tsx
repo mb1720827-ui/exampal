@@ -11,9 +11,11 @@ interface Props {
   questions: Question[];
   title: string;
   signedIn: boolean;
+  /** Set for questions that aren't in the bank. Their answers aren't saved to the student's progress. */
+  from?: "mine" | "library";
 }
 
-export function PracticeSession({ questions, title, signedIn }: Props) {
+export function PracticeSession({ questions, title, signedIn, from }: Props) {
   const router = useRouter();
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<(number | null)[]>(() => questions.map(() => null));
@@ -25,12 +27,12 @@ export function PracticeSession({ questions, title, signedIn }: Props) {
 
   // Save once, when the last question is answered, so a whole session costs one request.
   useEffect(() => {
-    if (!done || !signedIn || savedOnce.current) return;
+    if (!done || !signedIn || from || savedOnce.current) return;
     savedOnce.current = true;
     saveAttempts(questions.map((q, i) => ({ questionId: q.id, chosen: q.options[chosen[i] ?? 0] })))
       .then((r) => setSaved(r.ok ? "saved" : "failed"))
       .catch(() => setSaved("failed"));
-  }, [done, signedIn, questions, chosen]);
+  }, [done, signedIn, from, questions, chosen]);
 
   if (done) {
     const missedTopics = [...new Set(questions.filter((q, i) => chosen[i] !== q.answer).map((q) => q.topic))];
@@ -55,7 +57,7 @@ export function PracticeSession({ questions, title, signedIn }: Props) {
             </ul>
           </div>
         )}
-        {signedIn ? (
+        {from ? null : signedIn ? (
           <p className="text-sm text-zinc-500" role="status">
             {saved === "saved" ? "Progress saved." : saved === "failed" ? "Couldn't save your progress this time." : "Saving progress…"}
           </p>
@@ -152,10 +154,15 @@ export function PracticeSession({ questions, title, signedIn }: Props) {
                   </a>
                 </span>
               )}
-              {q.source === "generated" && <span>Drafted by AI, double-checked, reviewed by a person</span>}
-              <a href={reportMistakeUrl(q.id)} target="_blank" rel="noopener noreferrer" className="underline">
-                Report a mistake
-              </a>
+              {q.source === "generated" && (
+                <span>{from === "mine" ? "Made by AI and checked by AI. It can still be wrong." : "Drafted by AI, double-checked, reviewed by a person"}</span>
+              )}
+              {from === "library" && q.source === "authored" && <span>Added by a student, reviewed by a person</span>}
+              {from !== "mine" && (
+                <a href={reportMistakeUrl(q.id)} target="_blank" rel="noopener noreferrer" className="underline">
+                  Report a mistake
+                </a>
+              )}
             </p>
           </div>
           <button

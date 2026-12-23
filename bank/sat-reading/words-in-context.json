@@ -1,0 +1,137 @@
+[
+  {
+    "id": "sat-words-in-context-01",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "Marine biologist Amara Okafor's findings on coral bleaching were at first met with skepticism. Since then, however, studies by several independent research teams have ______ her conclusions, documenting the same bleaching pattern on reefs in three different oceans.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": [
+      "undermined",
+      "anticipated",
+      "obscured",
+      "corroborated"
+    ],
+    "answer": 3,
+    "explanation": "Independent studies finding the same pattern would confirm Okafor's work, so corroborated is correct. The word \"however\" signals a shift away from the early skepticism toward support.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-02",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "The following text is adapted from a review of a contemporary novel.\n\nThe novelist's prose is famously spare. She rarely uses two words where one will do, and her descriptions of the Sahel landscape are limited to a few carefully chosen details.\n\nAs used in the text, what does the word \"spare\" most nearly mean?",
+    "options": [
+      "lenient",
+      "extra",
+      "unused",
+      "economical"
+    ],
+    "answer": 3,
+    "explanation": "The writer uses few words and only a few details, so \"spare\" means economical here. The other meanings, such as extra or unused, don't fit a description of writing style.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-03",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "Although the city council described its new transit plan as ______, critics pointed out that the plan merely repackaged bus routes that had been proposed and rejected a decade earlier.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": [
+      "outdated",
+      "temporary",
+      "costly",
+      "innovative"
+    ],
+    "answer": 3,
+    "explanation": "\"Although\" sets up a contrast with the critics' claim that the plan was old and recycled, so the council must have called it innovative. The critics' point only makes sense against a claim that the plan was new.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-04",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "In her study of West African textile markets, the economist did not simply record prices. She sought to account for them, tracing each rise and fall to changes in cotton harvests, transport costs, and seasonal demand.\n\nAs used in the text, what does the phrase \"account for\" most nearly mean?",
+    "options": [
+      "take responsibility for",
+      "pay for",
+      "explain",
+      "add up"
+    ],
+    "answer": 2,
+    "explanation": "The economist traced each price change to its causes, so \"account for\" means explain. Recording prices is set against giving reasons for them.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-05",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "Earlier proposals to repair the aging bridge would have required closing the road for two years. The engineer's new proposal was more ______: it addressed the bridge's structural weaknesses while allowing traffic to keep flowing, a balance the earlier plans had failed to strike.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": [
+      "reckless",
+      "theoretical",
+      "ornamental",
+      "pragmatic"
+    ],
+    "answer": 3,
+    "explanation": "The proposal solved the real problem while avoiding a costly closure, so pragmatic is correct. It is a practical answer to real-world limits, not a reckless, decorative or merely theoretical one.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-06",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "The museum's director was candid about the exhibit's shortcomings. In an interview, she admitted that several artifacts had been poorly labeled and that the dim lighting hid important details.\n\nAs used in the text, what does the word \"candid\" most nearly mean?",
+    "options": [
+      "informally photographed",
+      "frank",
+      "cautious",
+      "biased"
+    ],
+    "answer": 1,
+    "explanation": "The director openly admitted the exhibit's problems, so \"candid\" means frank. Openly admitting faults is the opposite of being cautious, and nothing in the text suggests photography.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-07",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "Many early critics dismissed the poet's work as merely ______. Later scholars, however, recognized that her apparently simple rhymes concealed sophisticated allusions to classical literature.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": [
+      "simplistic",
+      "controversial",
+      "lengthy",
+      "obscure"
+    ],
+    "answer": 0,
+    "explanation": "Later scholars found depth beneath the \"apparently simple\" rhymes, so the early critics must have dismissed the work as simplistic. \"However\" contrasts that early judgment with the later discovery of sophistication.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-08",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "Fluent in Yoruba, Hausa, and French, the interpreter had an impressive command of languages, which allowed her to work at regional trade summits without any assistance.\n\nAs used in the text, what does the word \"command\" most nearly mean?",
+    "options": [
+      "mastery",
+      "view",
+      "authority over others",
+      "order"
+    ],
+    "answer": 0,
+    "explanation": "Fluency in three languages that lets her work without help shows skill, so \"command\" means mastery here. The text is about her ability with languages, not her giving orders or having power over people.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-words-in-context-09",
+    "subject": "sat-reading",
+    "topic": "Words in context",
+    "stem": "Because the drought had lasted several years, the researchers expected the lake's fish populations to have declined sharply. Their survey, however, revealed that the populations had remained remarkably ______, varying by less than 5 percent over the entire period.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": [
+      "diverse",
+      "scarce",
+      "migratory",
+      "stable"
+    ],
+    "answer": 3,
+    "explanation": "Populations that varied by less than 5 percent stayed nearly constant, so stable is correct. \"However\" contrasts this result with the expected sharp decline.",
+    "source": "generated"
+  }
+]
