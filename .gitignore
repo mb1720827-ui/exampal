@@ -43,3 +43,6 @@ next-env.d.ts
 
 # generated from bank/ by `npm run bank`
 src/data/bank.generated.json
+
+# Supabase CLI
+supabase/.temp/
