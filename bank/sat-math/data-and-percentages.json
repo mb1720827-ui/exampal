@@ -1,0 +1,137 @@
+[
+  {
+    "id": "sat-data-and-percentages-01",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "The number of members in a school debate club rose from 80 to 100. By what percent did the number of members increase?",
+    "options": [
+      "80%",
+      "125%",
+      "20%",
+      "25%"
+    ],
+    "answer": 3,
+    "explanation": "The increase is 100 - 80 = 20, and 20/80 = 0.25, so the increase is 25%. Dividing by the new value (20/100) wrongly gives 20%.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-02",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "A shop prices a bag at 5,000 naira. The price is increased by 20%, and later the new price is decreased by 20%. What is the final price of the bag?",
+    "options": [
+      "4,800 naira",
+      "5,200 naira",
+      "4,000 naira",
+      "5,000 naira"
+    ],
+    "answer": 0,
+    "explanation": "After the increase the price is 5,000 x 1.20 = 6,000 naira, and after the decrease it is 6,000 x 0.80 = 4,800 naira. The 20% decrease is taken from a larger amount, so the price does not return to 5,000.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-03",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "A data set consists of the values 3, 5, 7, 8 and 12. If the value 12 is replaced by 32, which statement about the new data set is true?",
+    "options": [
+      "The mean increases by 4 and the median stays the same",
+      "The mean increases by 20 and the median stays the same",
+      "The mean stays the same and the median increases by 4",
+      "Both the mean and the median increase by 4"
+    ],
+    "answer": 0,
+    "explanation": "The sum increases by 20, and 20/5 = 4, so the mean increases by 4. The middle value is still 7, so the mean increases by 4 and the median stays the same.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-04",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "A survey asked 200 students which subject they prefer. Of the 100 Grade 11 students, 45 prefer Math and 55 prefer Science. Of the 100 Grade 12 students, 60 prefer Math and 40 prefer Science. If one student who prefers Math is chosen at random, what is the probability that the student is in Grade 12?",
+    "options": [
+      "3/10",
+      "3/5",
+      "21/40",
+      "4/7"
+    ],
+    "answer": 3,
+    "explanation": "A total of 45 + 60 = 105 students prefer Math, and 60 of them are in Grade 12. The probability is 60/105 = 4/7.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-05",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "After a 15% discount, the price of a phone is 34,000 naira. What was the price of the phone before the discount?",
+    "options": [
+      "39,100 naira",
+      "40,000 naira",
+      "28,900 naira",
+      "49,000 naira"
+    ],
+    "answer": 1,
+    "explanation": "The discounted price is 85% of the original, so 0.85p = 34,000 and p = 34,000/0.85 = 40,000 naira. Adding 15% of 34,000 gives 39,100, which uses the wrong base.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-06",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "In a school, 40% of the students study science subjects. Of these science students, 25% belong to the chemistry club. What percent of all students in the school belong to the chemistry club? (Assume only science students join the chemistry club.)",
+    "options": [
+      "15%",
+      "62.5%",
+      "65%",
+      "10%"
+    ],
+    "answer": 3,
+    "explanation": "The fraction is 0.40 x 0.25 = 0.10, so 10% of all students belong to the chemistry club. Percents of percents are multiplied, not added or subtracted.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-07",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "Data set A is 10, 10, 10, 10, 10. Data set B is 2, 6, 10, 14, 18. Which statement about the two data sets is true?",
+    "options": [
+      "Both sets have the same standard deviation because they have the same mean",
+      "Set B has a greater standard deviation than Set A",
+      "Set A has a greater standard deviation than Set B",
+      "Set B has a greater mean than Set A"
+    ],
+    "answer": 1,
+    "explanation": "Both sets have a mean of 10, but the values in Set B are spread far from 10 while every value in Set A equals 10. So Set B has a greater standard deviation than Set A.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-08",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "A city has 120,000 adult residents. In a random sample of 400 adult residents, 90 said they support building a new public park. Based on the sample, which is the best estimate of the number of adult residents in the city who support building the park?",
+    "options": [
+      "90,000",
+      "10,800",
+      "27,000",
+      "22,500"
+    ],
+    "answer": 2,
+    "explanation": "The sample proportion is 90/400 = 0.225. Applying it to the whole city gives 0.225 x 120,000 = 27,000.",
+    "source": "generated"
+  },
+  {
+    "id": "sat-data-and-percentages-09",
+    "subject": "sat-math",
+    "topic": "Data and percentages",
+    "stem": "A random sample of students in a state was surveyed, and 35% said they walk to school. The survey reports a margin of error of 4 percentage points. Which conclusion is most appropriate?",
+    "options": [
+      "The true percentage of students in the state who walk to school is plausibly between 31% and 39%",
+      "The true percentage of students in the state who walk to school is plausibly between 33% and 37%",
+      "The true percentage of students in the state who walk to school is plausibly between 35% and 39%",
+      "Exactly 35% of all students in the state walk to school"
+    ],
+    "answer": 0,
+    "explanation": "A margin of error of 4 percentage points gives the interval 35 - 4 to 35 + 4. So the true percentage of students in the state who walk to school is plausibly between 31% and 39%.",
+    "source": "generated"
+  }
+]

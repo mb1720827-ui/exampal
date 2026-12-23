@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { Suspense } from "react";
+import { Fragment, Suspense } from "react";
 import { allQuestions, getBank, SUBJECTS, topicCounts } from "@/lib/bank";
+import { countByExam } from "@/lib/own";
 import { topicStats, weakTopics, type Attempt } from "@/lib/practice";
 import { REPO_URL } from "@/lib/site";
 import { createClient } from "@/lib/supabase/server";
@@ -18,44 +19,61 @@ export default function Home() {
       </Suspense>
 
       <section>
-        <h1 className="text-3xl font-bold tracking-tight">Practise for JAMB. Learn from every answer.</h1>
+        <h1 className="text-3xl font-bold tracking-tight">Practise for your exam. Learn from every answer.</h1>
         <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-          Free UTME practice with a clear explanation for every answer, from an open question bank that anyone can check
-          and improve. No account needed to start.
+          Free practice for JAMB, IELTS, SAT and university courses, with a clear explanation for every
+          answer. No account needed to start.
         </p>
       </section>
 
-      {SUBJECTS.map(({ id: subject, name }) => (
-        <section key={subject} className={card}>
-          <div className="flex items-start justify-between gap-3">
-            <div>
-              <h2 className="text-lg font-semibold">{name}</h2>
-              <p className="text-sm text-zinc-500">{getBank(subject).length} questions</p>
+      {SUBJECTS.map(({ id: subject, name, exam }, i) => (
+        <Fragment key={subject}>
+          {exam !== SUBJECTS[i - 1]?.exam && <h2 className="-mb-3 text-sm font-semibold uppercase tracking-wide text-zinc-500">{exam}</h2>}
+          <section className={card}>
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <h3 className="text-lg font-semibold">{name}</h3>
+                <p className="text-sm text-zinc-500">{getBank(subject).length} questions</p>
+              </div>
+              <Link
+                href={practiceHref(subject)}
+                className="shrink-0 rounded-lg bg-emerald-700 px-4 py-2.5 font-medium text-white hover:bg-emerald-800"
+              >
+                Start 10 questions
+              </Link>
             </div>
-            <Link
-              href={practiceHref(subject)}
-              className="shrink-0 rounded-lg bg-emerald-700 px-4 py-2.5 font-medium text-white hover:bg-emerald-800"
-            >
-              Start 10 questions
-            </Link>
-          </div>
-          <details className="mt-3">
-            <summary className="cursor-pointer text-sm text-zinc-600 dark:text-zinc-400">Practise one topic</summary>
-            <ul className="mt-3 flex flex-wrap gap-2">
-              {topicCounts(subject).map(({ topic }) => (
-                <li key={topic}>
-                  <Link
-                    href={practiceHref(subject, { topic })}
-                    className="block rounded-full border border-zinc-300 px-3 py-1.5 text-sm hover:border-emerald-600 dark:border-zinc-700"
-                  >
-                    {topic}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </details>
-        </section>
+            <details className="mt-3">
+              <summary className="cursor-pointer text-sm text-zinc-600 dark:text-zinc-400">Practise one topic</summary>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {topicCounts(subject).map(({ topic }) => (
+                  <li key={topic}>
+                    <Link
+                      href={practiceHref(subject, { topic })}
+                      className="block rounded-full border border-zinc-300 px-3 py-1.5 text-sm hover:border-emerald-600 dark:border-zinc-700"
+                    >
+                      {topic}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </section>
+        </Fragment>
       ))}
+
+      <section className={card}>
+        <h2 className="text-lg font-semibold">Can&apos;t find your exam?</h2>
+        <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
+          Let AI make questions from a topic, your notes or a photo of a page. Or add your own.
+        </p>
+        <Link href="/my" className="mt-3 inline-block rounded-lg bg-emerald-700 px-4 py-2.5 font-medium text-white hover:bg-emerald-800">
+          Make your own practice
+        </Link>
+      </section>
+
+      <Suspense fallback={null}>
+        <Library />
+      </Suspense>
 
       <Suspense fallback={null}>
         <Progress />
@@ -71,6 +89,10 @@ export default function Home() {
         <a href={REPO_URL} className="mt-3 inline-block font-medium text-emerald-700 underline dark:text-emerald-400">
           Contribute questions on GitHub
         </a>
+        <p className="mt-3 text-xs text-zinc-500">
+          All questions are original practice questions, not real past papers. ExamPal isn&apos;t connected to or endorsed by JAMB, the IELTS
+          partners or the College Board, which owns the SAT trademark.
+        </p>
       </section>
     </main>
   );
@@ -104,6 +126,31 @@ async function SignedInHeader() {
     data: { user },
   } = await supabase.auth.getUser();
   return <Header email={user?.email ?? null} />;
+}
+
+/** Questions students offered that a reviewer approved. */
+async function Library() {
+  const supabase = await createClient();
+  // shortcut: counts at most 1,000 rows, move the count into the database view when the library gets close to that
+  const { data } = await supabase.from("exampal_library").select("exam").limit(1000);
+  if (!data || data.length === 0) return null;
+  return (
+    <section className={card}>
+      <h2 className="text-lg font-semibold">Added by students</h2>
+      <ul className="mt-3 flex flex-wrap gap-2">
+        {countByExam(data).map(({ exam, count }) => (
+          <li key={exam}>
+            <Link
+              href={`/practice?${new URLSearchParams({ library: exam })}`}
+              className="block rounded-full border border-zinc-300 px-3 py-1.5 text-sm hover:border-emerald-600 dark:border-zinc-700"
+            >
+              {exam} ({count})
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 }
 
 async function Progress() {

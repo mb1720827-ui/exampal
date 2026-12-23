@@ -1,0 +1,137 @@
+[
+  {
+    "id": "iel-academic-vocabulary-01",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Choose the word that best completes the sentence: The researchers carried out further trials in order to ______ their original hypothesis with independent evidence.",
+    "options": [
+      "correlate",
+      "coordinate",
+      "corroborate",
+      "collaborate"
+    ],
+    "answer": 2,
+    "explanation": "To \"corroborate\" means to confirm or support a claim with additional evidence, which fits \"with independent evidence\". The other words mean to work together, to organise, or to show a mutual relationship.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-02",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Read the sentence: \"The new tax policy had a negligible effect on national unemployment figures.\" What does \"negligible\" mean in this sentence?",
+    "options": [
+      "harmful or damaging",
+      "large enough to be clearly noticed",
+      "so small as to be unimportant",
+      "ignored by officials"
+    ],
+    "answer": 2,
+    "explanation": "\"Negligible\" means \"so small as to be unimportant\", so the policy hardly changed unemployment. It is often confused with \"negative\" or \"neglected\", which have different meanings.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-03",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Choose the correct word form: The ______ of the survey data took the research team almost three months to complete.",
+    "options": [
+      "analyse",
+      "analytically",
+      "analytical",
+      "analysis"
+    ],
+    "answer": 3,
+    "explanation": "After \"The\" and before \"of\", the sentence needs a noun, and \"analysis\" is the noun form. \"Analyse\" is a verb, \"analytical\" an adjective and \"analytically\" an adverb.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-04",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Choose the verb that forms the correct academic collocation: Rising sea levels ______ a serious threat to many low-lying coastal cities.",
+    "options": [
+      "pose",
+      "do",
+      "make",
+      "give"
+    ],
+    "answer": 0,
+    "explanation": "The standard collocation is \"pose a threat\", so \"pose\" is correct. English does not normally say \"make\", \"give\" or \"do\" a threat in this sense.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-05",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Read the passage: \"Twenty years ago, mobile phones were owned mainly by business people. Today, however, they have become ubiquitous. They can be seen in rural markets, city offices, classrooms and on public transport, and even many young children use them daily.\" In the passage, the word \"ubiquitous\" is closest in meaning to:",
+    "options": [
+      "found everywhere",
+      "very expensive",
+      "technologically advanced",
+      "absolutely necessary"
+    ],
+    "answer": 0,
+    "explanation": "\"Ubiquitous\" means \"found everywhere\", which the passage supports by listing markets, offices, classrooms and transport. The passage says nothing about cost, technology level or necessity.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-06",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Which sentence is most appropriate in style for an IELTS Academic Writing Task 2 essay?",
+    "options": [
+      "Exercise is, like, really great for getting rid of stress.",
+      "The evidence suggests that regular exercise may help to reduce stress levels.",
+      "Everybody knows that exercise totally kills stress.",
+      "It's obvious that you should exercise if you're stressed."
+    ],
+    "answer": 1,
+    "explanation": "\"The evidence suggests that regular exercise may help to reduce stress levels.\" uses formal vocabulary and cautious hedging (suggests, may), which suits academic writing. The other sentences are informal, use contractions or make overstated claims.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-07",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Read the sentence: \"Many scientists argue that the two theories are incompatible.\" What does \"incompatible\" mean here?",
+    "options": [
+      "impossible to understand",
+      "unable to exist or be true together",
+      "not similar in size",
+      "not yet complete"
+    ],
+    "answer": 1,
+    "explanation": "\"Incompatible\" means \"unable to exist or be true together\", so accepting one theory means rejecting the other. The prefix in- means \"not\", and compatible means able to exist together.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-08",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Choose the linking word that best completes the sentence: The experiment was carefully designed and well funded; ______, the results were inconclusive.",
+    "options": [
+      "nevertheless",
+      "therefore",
+      "consequently",
+      "furthermore"
+    ],
+    "answer": 0,
+    "explanation": "The second clause contrasts with the first, because good design would normally lead to clear results, so \"nevertheless\" is correct. \"Therefore\" and \"consequently\" show result, and \"furthermore\" adds a similar point.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-academic-vocabulary-09",
+    "subject": "ielts-english",
+    "topic": "Academic vocabulary",
+    "stem": "Choose the word that best completes this description of a graph: Oil prices ______ considerably over the decade, rising and falling unpredictably from year to year.",
+    "options": [
+      "escalated",
+      "stabilised",
+      "fluctuated",
+      "plummeted"
+    ],
+    "answer": 2,
+    "explanation": "\"Fluctuated\" means changed up and down irregularly, which matches \"rising and falling unpredictably\". \"Stabilised\" means stayed steady, \"escalated\" means rose and \"plummeted\" means fell sharply.",
+    "source": "generated"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "iel-grammar-and-linking-words-01",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the option that best completes the sentence: The new rail line has reduced travel time considerably. ______, many commuters still prefer to drive because of the limited number of stations.",
+    "options": [
+      "Therefore",
+      "Similarly",
+      "For instance",
+      "Nevertheless"
+    ],
+    "answer": 3,
+    "explanation": "The second sentence contrasts with the benefit described in the first, so a contrast linker is needed. \"Nevertheless\" introduces a result that goes against expectation, while the other options show result, similarity or example.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-02",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the grammatically correct sentence.",
+    "options": [
+      "By the time the researchers published their findings, the government had already changed the policy.",
+      "By the time the researchers were publishing their findings, the government has changed the policy.",
+      "By the time the researchers published their findings, the government has already changed the policy.",
+      "By the time the researchers had published their findings, the government already changes the policy."
+    ],
+    "answer": 0,
+    "explanation": "An action completed before another past action takes the past perfect, so \"By the time the researchers published their findings, the government had already changed the policy.\" is correct. The other versions wrongly mix present tenses into a past time frame.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-03",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the option that best completes the sentence: ______ the heavy rainfall, the outdoor festival went ahead as planned.",
+    "options": [
+      "However",
+      "Even though",
+      "Although",
+      "Despite"
+    ],
+    "answer": 3,
+    "explanation": "The gap is followed by a noun phrase (the heavy rainfall), so a preposition is required. \"Despite\" takes a noun phrase, whereas although and even though need a full clause and however is a sentence adverb.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-04",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the option that best completes the sentence: If the city council ______ more money in public transport ten years ago, traffic congestion would not be so severe today.",
+    "options": [
+      "would have invested",
+      "had invested",
+      "has invested",
+      "invested"
+    ],
+    "answer": 1,
+    "explanation": "This is a mixed conditional: an unreal past condition with a present result, so the if-clause needs the past perfect. \"had invested\" correctly refers to the past, and would never appears in the if-clause in standard grammar.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-05",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Read the extract and choose the word that best fills the gap.\n\nUrban gardens offer several benefits to local communities. They provide fresh, affordable vegetables for residents. ______, they create shared spaces where neighbours can meet and work together, which helps to reduce social isolation.",
+    "options": [
+      "Consequently",
+      "Otherwise",
+      "Furthermore",
+      "Instead"
+    ],
+    "answer": 2,
+    "explanation": "The second sentence adds another benefit to the first, so an addition linker is needed. \"Furthermore\" adds a further point, while consequently shows result, instead shows replacement and otherwise shows an alternative condition.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-06",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the grammatically correct sentence.",
+    "options": [
+      "The number of students applying to study abroad rose sharply since 2015.",
+      "The number of students applying to study abroad has risen sharply since 2015.",
+      "A number of students applying to study abroad has risen sharply since 2015.",
+      "The number of students applying to study abroad have risen sharply since 2015."
+    ],
+    "answer": 1,
+    "explanation": "\"The number of\" takes a singular verb, and \"since 2015\" requires the present perfect, so \"The number of students applying to study abroad has risen sharply since 2015.\" is correct. The past simple cannot be used with since, and a number of means many and changes the meaning.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-07",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the option that best completes the sentence: The report, ______ was published last month, highlights the rising cost of healthcare in rural areas.",
+    "options": [
+      "which",
+      "what",
+      "that",
+      "who"
+    ],
+    "answer": 0,
+    "explanation": "The clause between commas is a non-defining relative clause about a thing, so \"which\" is required. That cannot introduce a non-defining clause, what is not a relative pronoun here, and who refers to people.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-08",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the option that best completes the sentence: Not only ______ the price of fuel, but it also introduced new taxes on imported vehicles.",
+    "options": [
+      "the government did raise",
+      "did the government raise",
+      "the government raised",
+      "has raised the government"
+    ],
+    "answer": 1,
+    "explanation": "When a sentence begins with the negative expression \"Not only\", subject and auxiliary are inverted. \"did the government raise\" provides this inversion and matches the past tense of introduced in the second clause.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-grammar-and-linking-words-09",
+    "subject": "ielts-english",
+    "topic": "Grammar and linking words",
+    "stem": "Choose the option that best completes the sentence: Many species of fish are declining rapidly ______ overfishing and the pollution of coastal waters.",
+    "options": [
+      "owing to",
+      "so that",
+      "as a result",
+      "in order to"
+    ],
+    "answer": 0,
+    "explanation": "The gap introduces the cause, which is expressed as noun phrases, so a prepositional cause linker is needed. \"owing to\" means because of and takes a noun phrase, whereas so that and in order to express purpose and as a result would need of before a noun.",
+    "source": "generated"
+  }
+]

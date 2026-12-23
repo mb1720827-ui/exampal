@@ -13,8 +13,7 @@ import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { z } from "zod";
-import { REVIEW_INSTRUCTIONS } from "../src/lib/eval-score";
-import { decide, DraftsSchema, nextIds, toQuestion, topicSlug, VerdictsSchema } from "../src/lib/factory";
+import { decide, draftPrompt, DraftsSchema, nextIds, reviewPrompt, toQuestion, topicSlug, VerdictsSchema } from "../src/lib/factory";
 import { loadBank } from "../src/lib/load-bank";
 import { LETTERS, type Question } from "../src/lib/questions";
 import { mulberry32 } from "../src/lib/rng";
@@ -45,13 +44,13 @@ async function main() {
   const existing = bank.questions.filter((q) => q.subject === subject.id && q.topic === topic);
 
   log(`Drafting ${count} ${subject.name} questions on "${topic}"…`);
-  const drafts = DraftsSchema.parse(await runClaude(claude, draftPrompt(subject.name, topic, count, existing), DraftsSchema)).questions.slice(0, count);
+  const drafts = DraftsSchema.parse(await runClaude(claude, draftPrompt(subject.exam, subject.name, topic, count, existing), DraftsSchema)).questions.slice(0, count);
   const ids = nextIds(`${subject.id.slice(0, 3)}-${topicSlug(topic)}`, bank.questions.map((q) => q.id), drafts.length);
   const rng = mulberry32(Date.now());
   const questions = drafts.map((d, i) => toQuestion(d, { id: ids[i], subject: subject.id, topic }, rng));
 
   log(`Answering them blind in a separate run…`);
-  const { verdicts } = VerdictsSchema.parse(await runClaude(claude, reviewPrompt(subject.name, topic, questions), VerdictsSchema));
+  const { verdicts } = VerdictsSchema.parse(await runClaude(claude, reviewPrompt(subject.exam, subject.name, topic, questions), VerdictsSchema));
   const decided = decide(questions, verdicts);
   const rejected = decided.rejected;
   let accepted = decided.accepted;
@@ -85,35 +84,6 @@ async function main() {
   }
 }
 
-function draftPrompt(subject: string, topic: string, count: number, existing: Question[]): string {
-  const avoid = existing.length > 0 ? `\nDon't repeat or closely copy these existing questions:\n${existing.map((q) => `- ${q.stem}`).join("\n")}\n` : "";
-  return `You write multiple-choice practice questions for Nigerian students preparing for the JAMB UTME.
-
-Subject: ${subject}
-Topic: ${topic} (from the official UTME syllabus)
-
-Write ${count} new questions on this topic.
-
-Rules:
-- Match real UTME questions in style and difficulty: one clear stem, four options, exactly one correct option.
-- Cover different parts of the topic, and mix recall, understanding and short calculations where the topic has them.
-- Wrong options should be believable mistakes a student might make.
-- Use SI units. Calculations should give clean numbers.
-- Write formulas in plain text (v = u + at, 9.8 m/s^2, H2SO4). No LaTeX or Markdown.
-- "answer" is the index (0-3) of the correct option.
-- "explanation" is 1-3 sentences. It must contain the exact text of the correct option and show why it is right.
-- Never refer to options by letter or position (no "option B"), because the options are shuffled afterwards.
-- Stay inside the UTME syllabus and be factually exact. If unsure about a fact, write a different question.
-${avoid}`;
-}
-
-function reviewPrompt(subject: string, topic: string, questions: Question[]): string {
-  const blocks = questions.map(
-    (q, i) => `Question ${i + 1}\nSubject: ${subject}\nTopic: ${topic}\n\n${q.stem}\n\n${q.options.map((o, j) => `${LETTERS[j]}. ${o}`).join("\n")}`,
-  );
-  return `${REVIEW_INSTRUCTIONS}\n\nThere are ${questions.length} questions below. Return one verdict for each, with its "number".\n\n${blocks.join("\n\n---\n\n")}`;
-}
-
 function prBody(command: string, accepted: Question[], rejected: { question: Question; reason: string }[], total: number, notes: Map<string, string>): string {
   const kept = accepted.map((q) =>
     [
@@ -128,7 +98,7 @@ function prBody(command: string, accepted: Question[], rejected: { question: Que
   return [
     `Drafted by Claude Code with \`${command}\`.`,
     `**Kept ${accepted.length} of ${total}.** Each kept question was answered by a separate run that never saw the key; it picked the same option and reported no problems. \`npm run check\` passes.`,
-    "Before merging, please check that each question is accurate, on the UTME syllabus and clearly worded. Edit or delete any that aren't.",
+    "Before merging, please check that each question is accurate, on the syllabus and clearly worded. Edit or delete any that aren't.",
     ...kept,
     ...(dropped.length > 0 ? ["### Rejected by the checks", dropped.join("\n")] : []),
     "🤖 Generated with [Claude Code](https://claude.com/claude-code)",

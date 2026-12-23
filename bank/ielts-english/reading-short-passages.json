@@ -1,0 +1,137 @@
+[
+  {
+    "id": "iel-reading-short-passages-01",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nIn many crowded cities, flat rooftops are being turned into small vegetable gardens. Supporters say these gardens reduce the heat absorbed by buildings, which can lower indoor temperatures during hot months. They also provide fresh produce for residents who live far from markets. However, not every roof is suitable. Older buildings may not be able to support the weight of wet soil, and installing waterproof layers can be expensive. City planners therefore recommend that an engineer inspects a building before any garden is created.\n\nWhich statement best summarises the passage?",
+    "options": [
+      "Rooftop gardens are mainly used to grow food for sale in markets.",
+      "Rooftop gardens offer real benefits, but buildings should be checked before they are created.",
+      "Older buildings are the most suitable places for rooftop gardens.",
+      "Rooftop gardens are too expensive for most cities to adopt."
+    ],
+    "answer": 1,
+    "explanation": "The passage lists advantages (cooler buildings, fresh food) and then warns that some roofs are unsuitable and need an engineer's inspection. So the best summary is: Rooftop gardens offer real benefits, but buildings should be checked before they are created.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-02",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nResearchers at a university followed 400 secondary school students for two years. They found that students who slept at least eight hours a night scored higher on memory tests than those who slept less. The difference was greatest in mathematics. The researchers also noticed that students who used their phones in bed tended to fall asleep later. They recommend that schools consider starting lessons later in the morning.\n\nWhich of the following statements is NOT GIVEN in the passage?",
+    "options": [
+      "The study lasted two years.",
+      "The improvement was greatest in mathematics.",
+      "Girls benefited more from extra sleep than boys did.",
+      "Using phones in bed was linked to falling asleep later."
+    ],
+    "answer": 2,
+    "explanation": "The passage never compares boys and girls, so 'Girls benefited more from extra sleep than boys did.' is Not Given. The other three statements are directly stated in the passage.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-03",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nWhen the new bridge opened, many residents greeted it with scepticism. They doubted that such a slender structure could survive the strong winds that sweep across the estuary every winter. Five years later, the bridge has carried millions of vehicles without a single serious problem, and even its fiercest critics now concede that the design was sound.\n\nIn the passage, the word 'concede' is closest in meaning to:",
+    "options": [
+      "carefully explain",
+      "strongly deny",
+      "admit reluctantly",
+      "publicly complain"
+    ],
+    "answer": 2,
+    "explanation": "The critics had doubted the bridge, but the evidence proved them wrong, so they now admit reluctantly that the design was sound. 'Concede' means to accept something is true, often unwillingly.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-04",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nA community library opened in 2018 with 1,200 registered members. After it introduced evening opening hours and free internet access, its membership rose by 25% by 2022. The library now plans to add a children's reading room, which it hopes will attract a further 300 members.\n\nAccording to the passage, how many registered members did the library have in 2022?",
+    "options": [
+      "1,500",
+      "1,225",
+      "1,200",
+      "1,800"
+    ],
+    "answer": 0,
+    "explanation": "A 25% rise on 1,200 is 0.25 x 1,200 = 300 extra members, so the total in 2022 was 1,500. The further 300 members are only a future hope and should not be added.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-05",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nWhen one country introduced a small charge on single-use plastic bags, the number of bags handed out by large supermarkets fell by more than 80% within a year. Critics had predicted that shoppers would simply pay the charge and carry on as before. The evidence suggests otherwise: even a modest fee can change everyday habits. Governments that want to reduce waste may find that small financial incentives work better than they expect.\n\nWhat is the writer's main purpose in this passage?",
+    "options": [
+      "To explain how plastic bags are manufactured",
+      "To show that the critics of the charge were correct",
+      "To criticise supermarkets for overusing plastic",
+      "To argue that small charges can successfully change people's behaviour"
+    ],
+    "answer": 3,
+    "explanation": "The writer uses the 80% fall as evidence and concludes that small financial incentives work, so the purpose is to argue that small charges can successfully change people's behaviour. The writer says the critics were wrong, not correct.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-06",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nMrs Adebayo has sold fabrics at the same market stall for thirty years. When online shops began offering similar fabrics at lower prices, several neighbouring traders closed their stalls. Mrs Adebayo, however, began photographing her stock and sending the pictures to regular customers through a messaging app. Customers now order in advance and collect their purchases at the stall. Last year her sales were the highest she has ever recorded.\n\nWhat can be inferred from the passage?",
+    "options": [
+      "Online shops charged more than Mrs Adebayo did.",
+      "Mrs Adebayo stopped selling at her market stall.",
+      "Mrs Adebayo's neighbours copied her methods.",
+      "Adapting to new technology helped Mrs Adebayo's business succeed."
+    ],
+    "answer": 3,
+    "explanation": "While other traders closed, she used a messaging app and achieved record sales, so we can infer that adapting to new technology helped Mrs Adebayo's business succeed. She still uses the stall, online shops were cheaper, and nothing is said about neighbours copying her.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-07",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nHoneybees share the location of food through a movement called the waggle dance. A bee returning to the hive moves in a figure-of-eight pattern, and the angle of its straight run shows the direction of the food relative to the sun. The length of the run shows how far away the food is. Other bees watch closely and then fly out to find it themselves.\n\nIn the last sentence, what does the word 'it' refer to?",
+    "options": [
+      "the straight run",
+      "the sun",
+      "the food",
+      "the hive"
+    ],
+    "answer": 2,
+    "explanation": "The other bees watch the dance and then fly out to find the food, which is the subject of the whole passage. The bees are already in the hive and do not search for the sun or the run.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-08",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nMangrove forests grow along tropical coastlines, including parts of the Niger Delta. Their tangled roots slow down incoming waves, which protects coastal villages from erosion and storm damage. The roots also give shelter to young fish, making mangroves important nurseries for local fisheries. Despite this, large areas have been cleared for firewood and building materials.\n\nComplete the sentence using NO MORE THAN TWO WORDS from the passage: Mangroves are described as important ________ for local fisheries.",
+    "options": [
+      "nurseries",
+      "tangled roots",
+      "storm damage",
+      "coastal villages"
+    ],
+    "answer": 0,
+    "explanation": "The passage states that mangroves are 'important nurseries for local fisheries', so the missing word is nurseries. The other phrases appear in the passage but do not fit this gap.",
+    "source": "generated"
+  },
+  {
+    "id": "iel-reading-short-passages-09",
+    "subject": "ielts-english",
+    "topic": "Reading short passages",
+    "stem": "Read the passage and answer the question.\n\nFor centuries, sailors relied on the stars to find their way across open water. In the eighteenth century, the invention of an accurate marine clock allowed navigators to calculate longitude reliably at sea. Today, satellite systems can show a ship's position to within a few metres. Each development has made sea travel safer than before.\n\nWhich is the most suitable heading for this paragraph?",
+    "options": [
+      "The invention of satellite systems",
+      "The dangers of sailing in the eighteenth century",
+      "Why sailors still prefer the stars",
+      "How ship navigation has improved over time"
+    ],
+    "answer": 3,
+    "explanation": "The paragraph moves from stars to marine clocks to satellites, showing each step made travel safer, so the best heading is 'How ship navigation has improved over time'. The other headings cover only one detail or are not supported by the passage.",
+    "source": "generated"
+  }
+]

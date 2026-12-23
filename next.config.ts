@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  experimental: { serverActions: { bodySizeLimit: "4mb" } }, // photos of notes, already shrunk in the browser
   turbopack: {
     rules: {
       "*.css": {

@@ -2,11 +2,13 @@ import { z } from "zod";
 
 const SUBJECT_ID = /^[a-z][a-z-]{1,39}$/;
 
-/** One subject in bank/subjects.json. Topics follow the official JAMB UTME syllabus. */
+/** One subject in bank/subjects.json. For JAMB subjects, topics follow the official UTME syllabus. */
 export const SubjectSchema = z
   .object({
     id: z.string().regex(SUBJECT_ID, "use lowercase letters and hyphens, e.g. \"physics\""),
     name: z.string().min(2).max(60),
+    /** The exam it belongs to. The home page groups subjects by this. */
+    exam: z.string().min(2).max(40).default("JAMB UTME"),
     topics: z.array(z.string().min(2).max(64)).min(1),
   })
   .strict();
@@ -33,5 +35,12 @@ export const QuestionSchema = z
   })
   .strict();
 export type Question = z.infer<typeof QuestionSchema>;
+
+/** Two options that read the same, ignoring case and spaces, make a question unanswerable. */
+export const optionsDiffer = (options: readonly string[]) => new Set(options.map((o) => o.trim().toLowerCase())).size === options.length;
+
+/** The explanation must name the correct option, which catches an answer key pointing at the wrong one. */
+export const explainsAnswer = (q: Pick<Question, "options" | "answer" | "explanation">) =>
+  q.explanation.toLowerCase().includes(q.options[q.answer].toLowerCase());
 
 export const LETTERS = ["A", "B", "C", "D"] as const;

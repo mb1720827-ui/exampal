@@ -1,0 +1,137 @@
+[
+  {
+    "id": "uni-national-income-01",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "An economy records these figures (in N billion): consumption expenditure 500, gross investment 150, government expenditure 200, exports 100 and imports 80. What is the Gross Domestic Product by the expenditure method?",
+    "options": [
+      "N870 billion",
+      "N950 billion",
+      "N1,030 billion",
+      "N770 billion"
+    ],
+    "answer": 0,
+    "explanation": "GDP = C + I + G + (X - M) = 500 + 150 + 200 + (100 - 80) = N870 billion. Imports are subtracted because they are spending on goods produced abroad.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-02",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "A country's GDP is N2,000 billion. Its citizens earn N150 billion in factor income from abroad, while foreigners earn N250 billion in factor income from the country. What is its Gross National Product?",
+    "options": [
+      "N1,900 billion",
+      "N2,400 billion",
+      "N2,100 billion",
+      "N1,750 billion"
+    ],
+    "answer": 0,
+    "explanation": "GNP = GDP + net factor income from abroad = 2,000 + (150 - 250) = N1,900 billion. Net factor income here is negative, so GNP is less than GDP.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-03",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "Net National Product at market prices is N3,000 million. Indirect taxes amount to N400 million and subsidies amount to N100 million. What is national income at factor cost?",
+    "options": [
+      "N2,500 million",
+      "N2,700 million",
+      "N3,500 million",
+      "N3,300 million"
+    ],
+    "answer": 1,
+    "explanation": "National income at factor cost = NNP at market prices - indirect taxes + subsidies = 3,000 - 400 + 100 = N2,700 million. Indirect taxes raise market prices above factor cost, while subsidies lower them.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-04",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "In 2024 a country's nominal GDP was N1,200 billion and the price index was 150 (base year = 100). What was its real GDP in base-year prices?",
+    "options": [
+      "N800 billion",
+      "N1,800 billion",
+      "N1,350 billion",
+      "N1,050 billion"
+    ],
+    "answer": 0,
+    "explanation": "Real GDP = (nominal GDP / price index) x 100 = (1,200 / 150) x 100 = N800 billion. Dividing by the price index removes the effect of price increases.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-05",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "A country has a national income of N60 billion and a population of 2 million people. What is its per capita income?",
+    "options": [
+      "N3,000",
+      "N30,000",
+      "N300,000",
+      "N120,000"
+    ],
+    "answer": 1,
+    "explanation": "Per capita income = national income / population = 60,000,000,000 / 2,000,000 = N30,000.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-06",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "A farmer sells wheat to a miller for N100. The miller sells the flour to a baker for N250, and the baker sells bread to consumers for N400. What is the total value added to national output?",
+    "options": [
+      "N750",
+      "N400",
+      "N150",
+      "N250"
+    ],
+    "answer": 1,
+    "explanation": "Value added at each stage is 100 + (250 - 100) + (400 - 250) = N400, which equals the value of the final product. Adding all sales together would double count intermediate goods.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-07",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "Which of the following is excluded when national income is measured by the income method?",
+    "options": [
+      "Rent received by landlords",
+      "Pensions paid by government to retired workers",
+      "Wages paid to factory workers",
+      "Profits of limited liability companies"
+    ],
+    "answer": 1,
+    "explanation": "Pensions paid by government to retired workers are transfer payments, since no current productive service is given in return, so they are excluded to avoid overstating national income.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-08",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "The method of measuring national income that adds up wages, rent, interest and profits earned by the factors of production is the",
+    "options": [
+      "income method",
+      "value added method",
+      "output method",
+      "expenditure method"
+    ],
+    "answer": 0,
+    "explanation": "The income method sums the rewards to the factors of production: wages to labour, rent to land, interest to capital and profit to entrepreneurs.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-national-income-09",
+    "subject": "uni-economics",
+    "topic": "National income",
+    "stem": "Which of the following is a reason why national income figures may understate the true level of economic activity in a developing country such as Nigeria?",
+    "options": [
+      "Much production is for subsistence and is not sold in the market",
+      "Exports are added to domestic expenditure",
+      "Indirect taxes are included in market prices",
+      "Depreciation of capital goods is deducted from GNP"
+    ],
+    "answer": 0,
+    "explanation": "Much production is for subsistence and is not sold in the market, so it has no recorded market value and is often left out of national income estimates, making them understate actual output.",
+    "source": "generated"
+  }
+]

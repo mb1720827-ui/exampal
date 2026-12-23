@@ -1,7 +1,7 @@
 // Pure helpers for the question factory (scripts/factory.ts): AI drafts questions, a blind second run answers them,
 // and only questions it agrees with are kept.
 import { z } from "zod";
-import { PROBLEMS } from "./eval-score";
+import { PROBLEMS, reviewInstructions } from "./eval-score";
 import { LETTERS, type Question } from "./questions";
 import { shuffle, type Rng } from "./rng";
 
@@ -68,6 +68,39 @@ export function toQuestion(draft: Draft, meta: { id: string; subject: string; to
 
 // "option B", "Answer (C)": wrong after shuffling. Capital letters only, so "the answer a student gives" is fine.
 const LETTER_REFERENCE = /\b(?:[Oo]ption|[Aa]nswer|[Cc]hoice)\s+\(?[A-D]\)?(?=[\s.,;:)]|$)/;
+
+/* Prompts, shared by the factory script and the in-app question maker (ai.ts). */
+
+export function draftPrompt(exam: string, subject: string, topic: string, count: number, existing: Question[]): string {
+  const avoid = existing.length > 0 ? `\nDon't repeat or closely copy these existing questions:\n${existing.map((q) => `- ${q.stem}`).join("\n")}\n` : "";
+  return `You write multiple-choice practice questions for Nigerian students preparing for this exam: ${exam}.
+
+Subject: ${subject}
+Topic: ${topic}
+
+Write ${count} new questions on this topic.
+
+Rules:
+- Match the real exam in style and difficulty, but write everything new. Never copy a past paper or a published question.
+- Each question has one clear stem, four options, exactly one correct option.
+- Cover different parts of the topic, and mix recall, understanding and short calculations where the topic has them.
+- Wrong options should be believable mistakes a student might make.
+- Use SI units. Calculations should give clean numbers.
+- Write formulas in plain text (v = u + at, 9.8 m/s^2, H2SO4). No LaTeX or Markdown.
+- "answer" is the index (0-3) of the correct option.
+- "explanation" is 1-3 sentences. It must contain the exact text of the correct option and show why it is right.
+- Never refer to options by letter or position (no "option B"), because the options are shuffled afterwards.
+- If a question needs a passage, put the whole passage (under 120 words) in the stem.
+- Stay inside what this exam covers and be factually exact. If unsure about a fact, write a different question.
+${avoid}`;
+}
+
+export function reviewPrompt(exam: string, subject: string, topic: string, questions: Question[]): string {
+  const blocks = questions.map(
+    (q, i) => `Question ${i + 1}\nSubject: ${subject}\nTopic: ${topic}\n\n${q.stem}\n\n${q.options.map((o, j) => `${LETTERS[j]}. ${o}`).join("\n")}`,
+  );
+  return `${reviewInstructions(exam)}\n\nThere are ${questions.length} questions below. Return one verdict for each, with its "number".\n\n${blocks.join("\n\n---\n\n")}`;
+}
 
 /** Keeps a question only if the blind reviewer chose the same option and reported no problems. */
 export function decide(questions: Question[], verdicts: Verdict[]) {

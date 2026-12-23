@@ -1,0 +1,137 @@
+[
+  {
+    "id": "uni-demand-and-supply-01",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "Which of the following best states the law of demand?",
+    "options": [
+      "Other things being equal, demand rises as consumers' income rises",
+      "Other things being equal, the quantity supplied of a good rises as its price rises",
+      "Other things being equal, the quantity demanded of a good falls as its price rises",
+      "Other things being equal, the quantity demanded of a good rises as its price rises"
+    ],
+    "answer": 2,
+    "explanation": "The law of demand states that, other things being equal, the quantity demanded of a good falls as its price rises, showing an inverse relationship between price and quantity demanded. The link between price and quantity supplied is the law of supply, not the law of demand.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-02",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "A movement along a demand curve for rice is caused by a change in",
+    "options": [
+      "the price of beans, a substitute for rice",
+      "the price of rice itself",
+      "consumers' tastes for rice",
+      "the income of rice consumers"
+    ],
+    "answer": 1,
+    "explanation": "Only a change in the price of rice itself causes a movement along the demand curve, which is a change in quantity demanded. Changes in income, prices of related goods or tastes shift the whole demand curve.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-03",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "When the incomes of households in Ibadan rise, the demand for second-hand clothing falls. Second-hand clothing in this case is",
+    "options": [
+      "an inferior good",
+      "a Giffen good only",
+      "a complementary good",
+      "a normal good"
+    ],
+    "answer": 0,
+    "explanation": "A good whose demand falls when income rises is an inferior good. A normal good would see demand rise as income rises.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-04",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "Tea and sugar are complements. If the price of sugar rises sharply, what is most likely to happen in the market for tea?",
+    "options": [
+      "The demand curve for tea shifts to the right",
+      "The supply curve for tea shifts to the right",
+      "The demand curve for tea shifts to the left",
+      "There is a movement up along the demand curve for tea"
+    ],
+    "answer": 2,
+    "explanation": "Because tea and sugar are used together, a higher sugar price makes drinking sweetened tea costlier, so the demand curve for tea shifts to the left. The price of tea itself has not changed, so this is a shift, not a movement along the curve.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-05",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "The demand and supply functions for a commodity are Qd = 100 - 2P and Qs = 20 + 2P, where P is price in naira. What are the equilibrium price and quantity?",
+    "options": [
+      "P = N40, Q = 20 units",
+      "P = N20, Q = 40 units",
+      "P = N20, Q = 60 units",
+      "P = N30, Q = 40 units"
+    ],
+    "answer": 2,
+    "explanation": "At equilibrium Qd = Qs, so 100 - 2P = 20 + 2P, giving 4P = 80 and P = 20. Substituting gives Q = 100 - 40 = 60, so P = N20, Q = 60 units.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-06",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "When the price of a loaf of bread rises from N10 to N12, the quantity demanded falls from 100 loaves to 80 loaves. Using the simple percentage method (based on the original values), the price elasticity of demand (in absolute value) is",
+    "options": [
+      "1, so demand is unitary elastic",
+      "2, so demand is elastic",
+      "0.5, so demand is inelastic",
+      "0.2, so demand is inelastic"
+    ],
+    "answer": 0,
+    "explanation": "Percentage change in quantity = (20/100) x 100 = 20%, and percentage change in price = (2/10) x 100 = 20%. Elasticity = 20%/20% = 1, so demand is unitary elastic.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-07",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "The government fixes a maximum price for petrol below the equilibrium market price. The most likely result is",
+    "options": [
+      "no effect, because the market stays at equilibrium",
+      "a surplus, because quantity supplied exceeds quantity demanded",
+      "a shortage, because quantity demanded exceeds quantity supplied",
+      "a rightward shift of the supply curve"
+    ],
+    "answer": 2,
+    "explanation": "A price ceiling set below equilibrium raises quantity demanded and lowers quantity supplied, causing a shortage, because quantity demanded exceeds quantity supplied. This often leads to queues and black markets.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-08",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "Which of the following will shift the supply curve of cassava to the right?",
+    "options": [
+      "An increase in consumers' incomes",
+      "An improvement in farming technology that lowers production costs",
+      "A rise in the wages paid to farm labourers",
+      "A rise in the price of cassava"
+    ],
+    "answer": 1,
+    "explanation": "An improvement in farming technology that lowers production costs lets farmers supply more at every price, shifting supply to the right. A rise in cassava's own price only causes a movement along the supply curve, and higher wages raise costs and shift supply left.",
+    "source": "generated"
+  },
+  {
+    "id": "uni-demand-and-supply-09",
+    "subject": "uni-economics",
+    "topic": "Demand and supply",
+    "stem": "If both the demand for and the supply of a good increase at the same time, what can be said with certainty about the new equilibrium?",
+    "options": [
+      "Equilibrium quantity rises, but the change in price is indeterminate",
+      "Equilibrium price rises, but the change in quantity is indeterminate",
+      "Equilibrium price falls and quantity rises",
+      "Both equilibrium price and quantity rise"
+    ],
+    "answer": 0,
+    "explanation": "Both shifts push quantity upward, but the increase in demand raises price while the increase in supply lowers it. Hence equilibrium quantity rises, but the change in price is indeterminate without knowing the relative sizes of the shifts.",
+    "source": "generated"
+  }
+]
