@@ -46,6 +46,25 @@ describe("makeQuestions", () => {
     expect(calls[1].input[0].text).not.toContain("It is Abuja");
   });
 
+  it("uses the next model when the first is overloaded", async () => {
+    gemini((letter) => ({ answer: letter, problems: [] }));
+    const working = fetch;
+    const models: string[] = [];
+    vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
+      models.push(JSON.parse(String(init.body)).model);
+      return models.length === 1 ? new Response("", { status: 503 }) : working(url, init);
+    });
+    expect(await makeQuestions({ exam: "Geography", topic: "Capitals" })).toHaveLength(3);
+    expect(models[1]).not.toBe(models[0]);
+  });
+
+  it("reports a slow AI as busy", async () => {
+    vi.spyOn(AbortSignal, "timeout").mockReturnValue(AbortSignal.abort());
+    vi.stubGlobal("fetch", async (_url: string, init: RequestInit) => init.signal!.throwIfAborted());
+    await expect(makeQuestions({ exam: "Geography", topic: "Capitals" })).rejects.toBeInstanceOf(AIBusyError);
+    vi.restoreAllMocks();
+  });
+
   it("reports a used-up free limit as busy", async () => {
     vi.stubGlobal("fetch", async () => new Response("", { status: 429 }));
     await expect(makeQuestions({ exam: "Geography", topic: "Capitals" })).rejects.toBeInstanceOf(AIBusyError);
