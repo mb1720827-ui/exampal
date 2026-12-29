@@ -4,7 +4,8 @@ import { z } from "zod";
 import { decide, draftPrompt, DraftsSchema, reviewPrompt, toQuestion, VerdictsSchema } from "./factory";
 import { explainsAnswer, optionsDiffer, type Question } from "./questions";
 
-const MODEL = "gemini-3.8-flash";
+// Tried in order. Flash-Lite first: it answers faster, and its free daily limit is far higher than Flash's.
+const MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"];
 const COUNT = 10;
 
 /** A photo as base64 JPEG, PNG or WebP. */
@@ -41,11 +42,27 @@ export async function makeQuestions({ exam, topic, notes, photo }: QuestionReque
 async function askAI<T>(prompt: string, schema: z.ZodType<T>, photo?: Photo): Promise<T> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error("GEMINI_API_KEY is not set");
-  const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+  const signal = AbortSignal.timeout(28_000); // two calls have to fit in the page's 60 seconds
+  let status = 0;
+  for (const model of MODELS) {
+    const response = await send(model, key, prompt, schema, signal, photo).catch((err) => {
+      if (signal.aborted) throw new AIBusyError("Gemini took too long");
+      throw err;
+    });
+    status = response.status;
+    if (status === 429 || status === 503) continue; // over its limit or overloaded: the next model may not be
+    if (!response.ok) throw new Error(`Gemini returned ${status}: ${(await response.text()).slice(0, 300)}`);
+    return schema.parse(JSON.parse(outputText(await response.json())));
+  }
+  throw new AIBusyError(`Gemini returned ${status}`);
+}
+
+function send(model: string, key: string, prompt: string, schema: z.ZodType, signal: AbortSignal, photo?: Photo) {
+  return fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
     method: "POST",
     headers: { "x-goog-api-key": key, "Content-Type": "application/json", "Api-Revision": "2026-05-20" },
     body: JSON.stringify({
-      model: MODEL,
+      model,
       store: false,
       input: [
         { type: "text", text: prompt },
@@ -53,11 +70,8 @@ async function askAI<T>(prompt: string, schema: z.ZodType<T>, photo?: Photo): Pr
       ],
       response_format: { type: "text", mime_type: "application/json", schema: z.toJSONSchema(schema, { target: "draft-7" }) },
     }),
-    signal: AbortSignal.timeout(28_000), // two calls have to fit in the page's 60 seconds
+    signal,
   });
-  if (response.status === 429 || response.status === 503) throw new AIBusyError(`Gemini returned ${response.status}`);
-  if (!response.ok) throw new Error(`Gemini returned ${response.status}: ${(await response.text()).slice(0, 300)}`);
-  return schema.parse(JSON.parse(outputText(await response.json())));
 }
 
 const Interaction = z.object({
